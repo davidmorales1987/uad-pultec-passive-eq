@@ -123,3 +123,4 @@ Yes, but each instance consumes CPU. On larger sessions, render or freeze finish
 Uad Pultec Passive Eq is a Universal Audio product, and Pultec is a trademark of Pulse Techniques. This page is an unofficial reference for Windows users and is not affiliated with or endorsed by Universal Audio or Pulse Techniques.
 
 <!-- m:5967c53026 -->
+
